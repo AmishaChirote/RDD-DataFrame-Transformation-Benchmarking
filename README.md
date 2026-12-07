@@ -11,7 +11,7 @@ In this activity I did the same transformations on a Spark RDD and a Spark DataF
 ## Files
 
 - `CO3_Activity2.ipynb` : full notebook (code and outputs)
-- `CO3_Activity2_Report.pdf` : comparison report with screenshots
+- `Report.pdf` : comparison report with screenshots
 - `screenshots/` : Spark UI and notebook screenshots
 
 ## Dataset
